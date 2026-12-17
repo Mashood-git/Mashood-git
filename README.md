@@ -142,8 +142,6 @@ Currently exploring and building new projects in Artificial Intelligence, Backen
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashood-git&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 <a href="https://leetcode.com/u/Mash00d/"><img width="49%" src="https://leetcard.jacoblin.cool/Mash00d?theme=dark&font=Fira%20Code" alt="LeetCode stats"/></a>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mashood-git&amp;theme=tokyo-night&amp;hide_border=true&amp;radius=8" alt="GitHub Contribution Activity"/>
-</div>
 
 ---
 
