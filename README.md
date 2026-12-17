@@ -1,70 +1,157 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Mashood Ahmed Shariff. Python. AI. Cloud.">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D73,100:0078D4&height=230&section=header&text=Mashood%20Ahmed%20Shariff&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Cloud%20Computing&descSize=18&descAlignY=60" width="100%" alt="Mashood Ahmed Shariff"/>
 
-<p><a href="https://www.linkedin.com/in/mashoodahmedshariff/">LinkedIn ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/Mash00d/">LeetCode ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Mashood-git">GitHub ›</a></p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+ML+Graduate;Python+Developer;AI+and+Cloud+Enthusiast;Building+Intelligent+Applications" alt="Typing introduction"/>
 
-<br>
+<br/>
 
-<h2>About</h2>
+<a href="https://www.linkedin.com/in/mashoodahmedshariff/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/Mash00d/"><img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+<a href="https://github.com/Mashood-git"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<p>I build applications with Python, backend development and AI/ML.<br>
-I’m currently exploring AWS, Generative AI and MLOps, and I’m open to<br>
-Software Engineering, Python, AI/ML and Cloud opportunities.</p>
+<img src="https://komarev.com/ghpvc/?username=Mashood-git&label=Profile%20Views&color=0078D4&style=for-the-badge" alt="Profile views"/>
 
-<br>
+</div>
 
-<h2>Projects</h2>
+---
 
-<a href="https://github.com/Mashood-git/EmployeeFlow"><img src="assets/employeeflow.svg" width="100%" alt="EmployeeFlow"></a>
+##  About Me
 
-<p>Intelligent leave and expense management with multi-step approvals, reimbursements and an audit trail.<br><a href="https://github.com/Mashood-git/EmployeeFlow">View on GitHub ›</a></p>
+I'm an **Artificial Intelligence and Machine Learning** engineer who enjoys turning ideas into working, cloud-ready applications, with a focus on **Python, backend development and AI/ML**.
 
-<br>
-<a href="https://github.com/Mashood-git/AI-Document-QA"><img src="assets/document-qa.svg" width="100%" alt="AI Document Q&amp;A"></a>
+- 🎓 B.E. in Artificial Intelligence and Machine Learning
+- ☁️ Microsoft Certified: **Azure Fundamentals (AZ-900)**
+- 🏅 **21 badges** earned on AWS Builder Center
+- 🌱 Currently exploring **AWS, Generative AI and MLOps**
+- 🎯 Open to **Software Engineering, Python, AI/ML and Cloud** opportunities
 
-<p>Upload a PDF, ask questions in natural language and get grounded answers with source and page details.<br><a href="https://github.com/Mashood-git/AI-Document-QA">View on GitHub ›</a></p>
+---
 
-<br>
-<a href="https://github.com/Mashood-git/EduTrack"><img src="assets/edutrack.svg" width="100%" alt="EduTrack"></a>
+## 🛠️ Tech Stack
 
-<p>A learning management system with learner and admin modules, course videos, notes and progress tracking.<br><a href="https://github.com/Mashood-git/EduTrack">View on GitHub ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://edutrack-idj0.onrender.com">Live demo ›</a></p>
+<div align="center">
 
-<br>
-<a href="https://github.com/Mashood-git/amazon-homepage-clone"><img src="assets/amazon-clone.svg" width="100%" alt="Amazon Homepage Clone"></a>
-
-<p>A frontend practice project covering responsive design, Flexbox and DOM manipulation.<br><a href="https://github.com/Mashood-git/amazon-homepage-clone">View on GitHub ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://mashood-git.github.io/amazon-homepage-clone/">Live demo ›</a></p>
-
-<br>
-<a href="https://github.com/Mashood-git/Student-Score-Prediction"><img src="assets/score-prediction.svg" width="100%" alt="EduPredict AI"></a>
-
-<p>A web app that uses linear regression to predict a student’s exam score from study habits and attendance.<br><a href="https://github.com/Mashood-git/Student-Score-Prediction">View on GitHub ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://student-score-prediction-60cq.onrender.com">Live demo ›</a></p>
-
-<br>
-
-<h2>Skills</h2>
-
-| Area | Technologies |
+| Area | Tools |
 |:---|:---|
-| Languages | Python, JavaScript, TypeScript, HTML, CSS |
-| Frameworks | FastAPI, Flask, Django, React, Node.js |
-| AI and ML | TensorFlow, OpenCV, scikit-learn, LangChain, RAG, NumPy, Pandas |
-| Databases | MySQL, PostgreSQL, MongoDB, SQLite, ChromaDB |
-| Cloud and tools | AWS, Azure, Docker, Git, GitHub, Linux, VS Code, Postman |
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts,html,css" alt="Python, JavaScript, TypeScript, HTML, CSS"/> |
+| **Backend & Frontend** | <img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,nodejs" alt="FastAPI, Flask, Django, React, Node.js"/> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn" alt="TensorFlow, OpenCV, scikit-learn"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" alt="MySQL, PostgreSQL, MongoDB, SQLite"/> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,linux" alt="AWS, Azure, Docker, Git, GitHub, Linux"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=vscode,postman" alt="VS Code, Postman"/> |
 
-<br>
+**Focus areas:** Machine Learning • Deep Learning • Computer Vision • Generative AI • RAG • LangChain • NumPy • Pandas
 
-<h2>Certifications</h2>
+</div>
 
-<p><b>Microsoft Certified: Azure Fundamentals (AZ-900)</b><br>
-21 AWS Builder Center badges<br>
-AWS Data Visualization Demonstrated · AWS Data Streaming Demonstrated<br>
-Preparing for AWS Certified Cloud Practitioner</p>
+---
 
-<br>
+## 🚀 Featured Projects
 
-<h2>Let’s connect.</h2>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p><a href="https://www.linkedin.com/in/mashoodahmedshariff/">LinkedIn ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/Mash00d/">LeetCode ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Mashood-git">GitHub ›</a></p>
+### 💼 [EmployeeFlow](https://github.com/Mashood-git/EmployeeFlow)
+Intelligent leave and expense workflow management system.
+
+`Python` `FastAPI` `Streamlit` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 CloudDoc AI
+AI-powered document processing and question-answering platform.
+
+`Python` `LangChain` `RAG` `AWS`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 [EduTrack](https://github.com/Mashood-git/EduTrack)
+Learning management system with role-based access.
+
+`Flask` `SQLite` `HTML` `CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 ML Prediction Platform
+End-to-end machine learning prediction pipeline.
+
+`Python` `FastAPI` `MLflow` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🕵️ Deepfake Detection
+Deep learning-based video classification system.
+
+`TensorFlow` `OpenCV` `CNN-LSTM`
+
+</td>
+<td width="50%" valign="top">
+
+### 📸 Face Attendance System
+Computer vision-based attendance management.
+
+`Python` `OpenCV` `MySQL`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🏆 Certifications & Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Microsoft_Certified-Azure_Fundamentals_(AZ--900)-0078D4?style=for-the-badge" alt="AZ-900"/>
+<img src="https://img.shields.io/badge/AWS_Builder_Center-21_Badges-FF9900?style=for-the-badge" alt="21 AWS Builder Center badges"/>
+<img src="https://img.shields.io/badge/AWS-Data_Visualization_Demonstrated-232F3E?style=for-the-badge" alt="AWS Data Visualization"/>
+<img src="https://img.shields.io/badge/AWS-Data_Streaming_Demonstrated-232F3E?style=for-the-badge" alt="AWS Data Streaming"/>
+
+📚 *Currently preparing for **AWS Certified Cloud Practitioner***
+
+</div>
+
+---
+
+## 📊 GitHub & LeetCode Stats
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mashood-git&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=Mashood-git&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashood-git&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<a href="https://leetcode.com/u/Mash00d/"><img width="49%" src="https://leetcard.jacoblin.cool/Mash00d?theme=dark&font=Fira%20Code" alt="LeetCode stats"/></a>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mashood-git&theme=tokyo-night&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🤝 Let's Connect
+
+I'm open to opportunities and collaborations.
+
+<a href="https://www.linkedin.com/in/mashoodahmedshariff/"><img src="https://img.shields.io/badge/LinkedIn-mashoodahmedshariff-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/Mash00d/"><img src="https://img.shields.io/badge/LeetCode-Mash00d-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+
+**Building. Learning. Innovating.**
+
+*Turning ideas into intelligent, real-world solutions.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D73,100:0078D4&height=110&section=footer" width="100%" alt=""/>
 
 </div>
