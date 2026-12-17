@@ -47,6 +47,7 @@ I'm an **Artificial Intelligence and Machine Learning** engineer who enjoys turn
 
 ---
 
+
 ## 🚀 Featured Projects
 
 <table>
@@ -54,17 +55,19 @@ I'm an **Artificial Intelligence and Machine Learning** engineer who enjoys turn
 <td width="50%" valign="top">
 
 ### 💼 [EmployeeFlow](https://github.com/Mashood-git/EmployeeFlow)
-Intelligent leave and expense workflow management system.
+
+Intelligent leave and expense workflow management system with policy-based approvals, exception detection and audit tracking.
 
 `Python` `FastAPI` `Streamlit` `SQLite`
 
 </td>
 <td width="50%" valign="top">
 
-### 📄 CloudDoc AI
-AI-powered document processing and question-answering platform.
+### 📄 [AI Document Q&A](https://github.com/Mashood-git/AI-Document-QA)
 
-`Python` `LangChain` `RAG` `AWS`
+AI-powered document question-answering system using Retrieval-Augmented Generation (RAG).
+
+`Python` `LangChain` `ChromaDB` `Gemini` `RAG`
 
 </td>
 </tr>
@@ -72,41 +75,47 @@ AI-powered document processing and question-answering platform.
 <td width="50%" valign="top">
 
 ### 🎓 [EduTrack](https://github.com/Mashood-git/EduTrack)
-Learning management system with role-based access.
 
-`Flask` `SQLite` `HTML` `CSS`
+Learning management system featuring role-based access, course management and learner progress tracking.
+
+`Python` `Flask` `SQLite` `HTML` `CSS`
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 ML Prediction Platform
-End-to-end machine learning prediction pipeline.
+### 📈 [Student Score Prediction](https://github.com/Mashood-git/Student-Score-Prediction)
 
-`Python` `FastAPI` `MLflow` `Docker`
+Machine learning application that predicts student academic performance based on multiple input factors.
+
+`Python` `Flask` `Pandas` `Scikit-learn`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🕵️ Deepfake Detection
-Deep learning-based video classification system.
+### 🛒 [Amazon Homepage Clone](https://github.com/Mashood-git/amazon-homepage-clone)
 
-`TensorFlow` `OpenCV` `CNN-LSTM`
+Amazon-inspired homepage recreation showcasing frontend development and web design fundamentals.
+
+`HTML` `CSS` `JavaScript`
 
 </td>
 <td width="50%" valign="top">
 
-### 📸 Face Attendance System
-Computer vision-based attendance management.
+### 🚧 Upcoming Projects
 
-`Python` `OpenCV` `MySQL`
+Currently exploring and building new projects in Artificial Intelligence, Backend Engineering and Cloud Computing.
+
+`Coming Soon`
 
 </td>
 </tr>
 </table>
 
 ---
+
+
 
 ## 🏆 Certifications & Achievements
 
