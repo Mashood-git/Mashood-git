@@ -54,7 +54,7 @@ I'm an **Artificial Intelligence and Machine Learning** engineer who enjoys turn
 <tr>
 <td width="50%" valign="top">
 
-### 💼 [EmployeeFlow](https://github.com/Mashood-git/EmployeeFlow)
+<strong>💼 <a href="https://github.com/Mashood-git/EmployeeFlow">EmployeeFlow</a></strong>
 
 Intelligent leave and expense workflow management system with policy-based approvals, exception detection and audit tracking.
 
@@ -63,7 +63,7 @@ Intelligent leave and expense workflow management system with policy-based appro
 </td>
 <td width="50%" valign="top">
 
-### 📄 [AI Document Q&A](https://github.com/Mashood-git/AI-Document-QA)
+<strong>📄 <a href="https://github.com/Mashood-git/AI-Document-QA">AI Document Q&A</a></strong>
 
 AI-powered document question-answering system using Retrieval-Augmented Generation (RAG).
 
@@ -74,7 +74,7 @@ AI-powered document question-answering system using Retrieval-Augmented Generati
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 [EduTrack](https://github.com/Mashood-git/EduTrack)
+<strong>🎓 <a href="https://github.com/Mashood-git/EduTrack">EduTrack</a></strong>
 
 Learning management system featuring role-based access, course management and learner progress tracking.
 
@@ -83,7 +83,7 @@ Learning management system featuring role-based access, course management and le
 </td>
 <td width="50%" valign="top">
 
-### 📈 [Student Score Prediction](https://github.com/Mashood-git/Student-Score-Prediction)
+<strong>📈 <a href="https://github.com/Mashood-git/Student-Score-Prediction">Student Score Prediction</a></strong>
 
 Machine learning application that predicts student academic performance based on multiple input factors.
 
@@ -94,7 +94,7 @@ Machine learning application that predicts student academic performance based on
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [Amazon Homepage Clone](https://github.com/Mashood-git/amazon-homepage-clone)
+<strong>🛒 <a href="https://github.com/Mashood-git/amazon-homepage-clone">Amazon Homepage Clone</a></strong>
 
 Amazon-inspired homepage recreation showcasing frontend development and web design fundamentals.
 
@@ -103,7 +103,7 @@ Amazon-inspired homepage recreation showcasing frontend development and web desi
 </td>
 <td width="50%" valign="top">
 
-### 🚧 Upcoming Projects
+<strong>🚧 Upcoming Projects</strong>
 
 Currently exploring and building new projects in Artificial Intelligence, Backend Engineering and Cloud Computing.
 
